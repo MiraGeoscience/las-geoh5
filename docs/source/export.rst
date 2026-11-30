@@ -10,7 +10,7 @@ among a small number of options controlling the process.
     :align: center
     :width: 100%
 
-    *Export Dialog.*
+    *Export Dialog. Blah Blah*
 
 To export a drillhole group to LAS files, the user chooses the drillhole group
 to export and pick a directory under which the files will be saved.
