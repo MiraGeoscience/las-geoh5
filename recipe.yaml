@@ -44,6 +44,7 @@ requirements:
     - tqdm >=4.66.1, 4.*
   run_constraints:
     # Security floors for transitive dependencies:
+    - python >=3.12.16,<3.13|>=3.13.18,<3.14|>=3.14.10  # CVE-2026-115557
     - pillow >=13.0.0  # GHSA-wqgw-9xfh-qf2g
 
 tests:
