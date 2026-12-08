@@ -429,15 +429,13 @@ files = [
 
 [[package]]
 name = "geoh5py"
-version = "0.14.0rc1"
+version = "0.14.0rc2.dev32+db0b70f2"
 description = "Python API for geoh5, an open file format for geoscientific data"
 optional = false
-python-versions = "<3.15,>=3.12"
+python-versions = ">=3.12,<3.15"
 groups = ["main"]
-files = [
-    {file = "geoh5py-0.14.0rc1-py3-none-any.whl", hash = "sha256:595ba278607959f2121fe5de41d2de9d89cfaa9e29b2e4561ba6e2b27a1ade67"},
-    {file = "geoh5py-0.14.0rc1.tar.gz", hash = "sha256:ece89a757e6dd9604c4f187d6b6c82d3162092f947d9d53efe612ca16504f4ce"},
-]
+files = []
+develop = false
 
 [package.dependencies]
 defusedxml = ">=0.7.1,<0.8"
@@ -446,6 +444,12 @@ numpy = "==2.4.*"
 Pillow = "==13.*"
 psutil = ">=7.2.2,<7.3"
 pydantic = "==2.12.*"
+
+[package.source]
+type = "git"
+url = "https://github.com/MiraGeoscience/geoh5py.git"
+reference = "develop"
+resolved_reference = "db0b70f2451442f91b674db44e817bbc5db9967e"
 
 [[package]]
 name = "h5py"
@@ -1707,4 +1711,4 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12,<3.15"
-content-hash = "74e3a8e8b3d1b06b74c21db3966ee68acaa8501f3f0afb7b31b62110197fcb9f"
+content-hash = "dba0d80976ce4fd00712f6457f85fc602f58821fda0ab084796dfcfa5282194e"
