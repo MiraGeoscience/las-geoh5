@@ -17,12 +17,8 @@ Release 0.3.2 (2025-12-18)
 Release 0.3.1 (2025-06-18)
 --------------------------
 
-- Build conda package faster with rattler-build
 - For PyPI, use dedicated package.rst as long description (readme field) instead of README.rst
-- Relock on latest git dev revisions
-- Re-versioned
 - Adjust ui.json
-- Update ui.json file as per latest adjustment in Analyst
 
 
 Release 0.3.0 (2025-02-07)
