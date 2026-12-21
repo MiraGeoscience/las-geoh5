@@ -20,8 +20,8 @@ import numpy as np
 from geoh5py import Workspace
 from geoh5py.groups import DrillholeGroup
 from geoh5py.objects import Drillhole, ObjectBase
-from geoh5py.shared import Entity
 from geoh5py.shared.concatenation import ConcatenatedDrillhole
+from geoh5py.shared.entity import Entity
 from tqdm import tqdm
 
 from las_geoh5.import_files.params import ImportOptions, NameOptions
@@ -430,8 +430,6 @@ def _patch_lasio_reader():
         return
 
     _logger.debug("Patching lasio.reader.configure_metadata_patterns")
-
-    # TODO: Propose change on lasio to fix possible version issue
 
     def configure_metadata_patterns(line, section_name):  # pylint: disable=too-many-locals
         """Configure regular-expression patterns to parse section meta-data lines.
