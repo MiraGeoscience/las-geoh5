@@ -17,7 +17,7 @@ Installation
 Install Conda
 ~~~~~~~~~~~~~
 
-Install Conda for Python 3.10 or higher. Follow this link to download its Windows installer (~140 MB of disk space):
+Install Conda for Python 3.12 or higher. Follow this link to download its Windows installer (~140 MB of disk space):
 
 `Miniforge <https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Windows-x86_64.exe>`_
 
@@ -51,7 +51,7 @@ This is as simple opening a miniforge terminal and running the following command
 
 .. code-block:: bash
 
-    conda create -n "las-geoh5" python=3.10
+    conda create -n "las-geoh5" python=3.12
     conda activate las-geoh5
     pip install las-geoh5
 
