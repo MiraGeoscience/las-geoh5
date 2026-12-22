@@ -429,7 +429,7 @@ files = [
 
 [[package]]
 name = "geoh5py"
-version = "0.14.0rc2.dev32+db0b70f2"
+version = "0.14.1.dev40+47add036"
 description = "Python API for geoh5, an open file format for geoscientific data"
 optional = false
 python-versions = ">=3.12,<3.15"
@@ -449,7 +449,7 @@ pydantic = "==2.12.*"
 type = "git"
 url = "https://github.com/MiraGeoscience/geoh5py.git"
 reference = "develop"
-resolved_reference = "db0b70f2451442f91b674db44e817bbc5db9967e"
+resolved_reference = "47add036d61e7ef651235699ad6e66ea5b37c10b"
 
 [[package]]
 name = "h5py"
